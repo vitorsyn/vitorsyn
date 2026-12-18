@@ -25,14 +25,8 @@
     <path class="wave" fill="none" stroke="url(#acc)" stroke-width="3"
       d="M0 250 Q100 210 200 250 T400 250 T600 250 T800 250 T1000 250 T1200 250 T1400 250 T1600 250"/>
   </g>
+  <text x="1110" y="190" text-anchor="end" class="t" font-size="150" font-weight="700" fill="url(#acc)" fill-opacity="0.18">&lt;/&gt;</text>
   <text x="70" y="105" class="t" font-size="22" fill="#2dd4bf" letter-spacing="4">OLÁ, EU SOU</text>
   <text x="68" y="165" class="t" font-size="58" font-weight="700" fill="#ffffff">João Vitor Silva</text>
-  <text x="70" y="208" class="t" font-size="24" fill="#c4c4d4">Desenvolvedor em formação · Backend · IoT<tspan class="blink" fill="#a78bfa"> _</tspan></text>
-  <g transform="translate(930 70)" class="t">
-    <rect width="200" height="130" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="url(#acc)" stroke-opacity="0.6"/>
-    <text x="100" y="50" text-anchor="middle" font-size="34" font-weight="700" fill="#ffffff">25.4°</text>
-    <text x="100" y="76" text-anchor="middle" font-size="13" fill="#a78bfa" letter-spacing="2">TEMPERATURA</text>
-    <circle cx="62" cy="104" r="5" fill="#22c55e"/>
-    <text x="74" y="109" font-size="14" fill="#c4c4d4">online</text>
-  </g>
+  <text x="70" y="208" class="t" font-size="24" fill="#c4c4d4">Desenvolvedor em formação · Backend · Java<tspan class="blink" fill="#a78bfa"> _</tspan></text>
 </svg>

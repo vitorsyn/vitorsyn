@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/SENAI-Desenvolvimento%20de%20Sistemas-a78bfa?style=flat-square" alt="SENAI">
 </p>
 
-Estudante de **Desenvolvimento de Sistemas no SENAI Lauro de Freitas**. Gosto de entender como as coisas funcionam por baixo: lógica, banco de dados e a parte que ninguém vê de um sistema. Meu foco é **backend**, mas no TCC acabei indo do sensor físico até a tela do celular, e curti cada camada no caminho.
+Estudante de **Desenvolvimento de Sistemas no SENAI Lauro de Freitas**. Gosto de entender como as coisas funcionam por baixo: lógica, banco de dados e a parte que ninguém vê de um sistema. Meu foco é **backend**, e sigo aprendendo na prática, um projeto de cada vez.
 
 ```java
 public class JoaoVitor {
@@ -18,26 +18,6 @@ public class JoaoVitor {
     String lema     = "Aprender fazendo.";
 }
 ```
-
-## 🌡️ Projeto em destaque: Sensorial
-
-<a href="https://github.com/vitorsyn/Sensorial">
-  <img src="https://raw.githubusercontent.com/vitorsyn/Sensorial/main/docs/img/painel-web.png" alt="Painel do Sensorial" width="100%">
-</a>
-
-**Monitoramento de temperatura e umidade em tempo real**, nosso TCC no SENAI. Um ESP32 com sensor DHT22 envia as leituras por MQTT, o app mostra tudo ao vivo, guarda o histórico e avisa no celular quando algo sai da faixa. Tem níveis de usuário com permissões no banco e versão web para o computador.
-
-`ESP32` `MQTT` `Supabase` `PostgreSQL` `React Native` `Expo` `TypeScript`
-
-[**Repositório**](https://github.com/vitorsyn/Sensorial) · [**Ver ao vivo**](https://sensorial-alpha.vercel.app)
-
-## 📂 Outros projetos
-
-| Projeto | O que é | Feito com |
-|---|---|---|
-| [**node-express**](https://github.com/vitorsyn/node-express) | API de produtos com login por token (JWT), banco SQLite e páginas EJS | Node.js · Express · Sequelize |
-| [**gerenciador-alunos**](https://github.com/vitorsyn/gerenciador-alunos) | Cadastro de alunos com cálculo de média e status de aprovação | HTML · CSS · JavaScript |
-| [**cadastro-alunos-c**](https://github.com/vitorsyn/cadastro-alunos-c) | Sistema de cadastro escolar no terminal, com edição, busca e ordenação | C (ANSI) |
 
 ## 🛠️ Ferramentas
 
